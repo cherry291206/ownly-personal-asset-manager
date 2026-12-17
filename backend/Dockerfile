@@ -1,5 +1,5 @@
 # Multi-stage Dockerfile tuned for free-tier cloud containers (512 MB RAM)
-FROM maven:3.10-eclipse-temurin-25 AS build
+FROM maven:3-eclipse-temurin-25 AS build
 WORKDIR /app
 COPY pom.xml .
 RUN mvn dependency:go-offline -B
