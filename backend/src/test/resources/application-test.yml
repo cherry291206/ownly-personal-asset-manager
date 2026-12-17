@@ -1,0 +1,15 @@
+spring:
+  mongodb:
+    uri: mongodb://127.0.0.1:27017/ownly_test
+    database: ownly_test
+
+ownly:
+  jwt:
+    secret: VGVzdE93bmx5Snd0U2VjcmV0S2V5VGhheUlzQXRMZWFzdDMyQnl0ZXNMb25nMTIzNDU2
+    access-token-minutes: 15
+    refresh-token-days: 1
+    remember-refresh-token-days: 30
+    reauth-token-minutes: 5
+  security:
+    encryption-key-base64: MDEyMzQ1Njc4OWFiY2RlZjAxMjM0NTY3ODlhYmNkZWY=
+    dev-return-reset-code: true

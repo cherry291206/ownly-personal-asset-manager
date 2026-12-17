@@ -1,0 +1,33 @@
+# Secrets & local env
+.env
+*.env
+!*.env.example
+secrets/
+*.jks
+*.keystore
+*.p12
+*.pem
+*.key
+
+# Local dev MongoDB data
+.local-mongodb/
+
+# Backend build
+backend/target/
+backend/.mvn/wrapper/maven-wrapper.jar
+
+# Android build & local config
+android/.gradle/
+android/local.properties
+android/**/build/
+android/.idea/
+android/*.iml
+android/**/*.iml
+android/captures/
+android/.cxx/
+android/app/release/
+
+# OS & editor
+.DS_Store
+Thumbs.db
+*.log

@@ -1,0 +1,30 @@
+OWNLY v1.0.0 (Build 1) — Release Notes
+======================================
+
+Release Date: 2026-12-17
+Application ID (Release): com.ownly.app
+Application ID (Debug):   com.ownly.app.debug
+Minimum Android SDK:      API 26 (Android 8.0)
+Target Android SDK:       API 35 (Android 15)
+
+Highlights:
+- Complete individual user authentication (Register, Sign In via email/username, Remember Session,
+  Rotating Refresh Tokens, Forgot/Reset Password, Change Password, Account Deletion).
+- Strict per-user data isolation enforced server-side on every endpoint and GridFS file.
+- Asset Management across 15 categories with Purchase/Current Valuations, Valuation History
+  (distinguishing user estimates vs external appraisals), and Ownership Event preservation.
+- Encrypted Asset Document storage in MongoDB GridFS (AES-256-GCM) with Android document picker,
+  %PDF- signature validation, in-app PdfRenderer viewer, replace, and delete.
+- Independent Personal Document Vault (14 categories: Aadhaar, PAN, Driving Licence, Passport,
+  Voter ID, Birth/Educational/Caste/Income/Residence Certificates, Ration Card, Bank, Insurance)
+  with masked numbers and password re-authentication (X-Reauth-Token) for reveal & downloads.
+- Warranty & Insurance management (active/expiring/expired warranties, policy premiums & claims).
+- Maintenance & Service history with recurring schedules and expenditure analytics.
+- Reminder center with WorkManager background sync, Android notifications, and Room offline cache.
+- Custom Royal Navy / Deep Blue / Antique Gold / Ivory Material 3 light & dark themes.
+
+Known Limitations:
+- Release APK requires a deployed HTTPS backend URL configured via -POWNLY_API_BASE_URL or the
+  in-app Backend Server URL setting (see docs/DEPLOYMENT_GUIDE.md).
+- Free-tier cloud hosts (e.g., Render free tier) sleep after 15 minutes of inactivity (~60s cold start),
+  and MongoDB Atlas M0 is capped at 512 MB total data + index storage.

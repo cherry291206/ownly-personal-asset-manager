@@ -1,0 +1,68 @@
+server:
+  port: ${SERVER_PORT:8080}
+  forward-headers-strategy: native
+
+spring:
+  application:
+    name: ownly-backend
+  threads:
+    virtual:
+      enabled: true
+  mongodb:
+    uri: ${MONGODB_URI:mongodb://127.0.0.1:27017/ownly}
+    database: ${MONGODB_DATABASE:ownly}
+  data:
+    mongodb:
+      auto-index-creation: true
+  servlet:
+    multipart:
+      max-file-size: 15MB
+      max-request-size: 20MB
+  mail:
+    host: ${SPRING_MAIL_HOST:}
+    port: ${SPRING_MAIL_PORT:587}
+    username: ${SPRING_MAIL_USERNAME:}
+    password: ${SPRING_MAIL_PASSWORD:}
+    properties:
+      mail:
+        smtp:
+          auth: true
+          starttls:
+            enable: true
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+  endpoint:
+    health:
+      show-details: never
+  health:
+    mail:
+      enabled: false
+
+springdoc:
+  api-docs:
+    path: /v3/api-docs
+  swagger-ui:
+    path: /swagger-ui.html
+
+ownly:
+  jwt:
+    secret: ${OWNLY_JWT_SECRET}
+    access-token-minutes: 15
+    refresh-token-days: 1
+    remember-refresh-token-days: 30
+    reauth-token-minutes: 5
+  security:
+    encryption-key-base64: ${OWNLY_ENCRYPTION_KEY}
+    max-failed-login-attempts: 5
+    lockout-minutes: 15
+    dev-return-reset-code: ${OWNLY_DEV_RETURN_RESET_CODE:false}
+    allowed-origins: ${OWNLY_ALLOWED_ORIGINS:*}
+  storage:
+    max-upload-bytes: 15728640
+  mail:
+    enabled: ${OWNLY_MAIL_ENABLED:false}
+    from: ${OWNLY_MAIL_FROM:noreply@ownly.local}

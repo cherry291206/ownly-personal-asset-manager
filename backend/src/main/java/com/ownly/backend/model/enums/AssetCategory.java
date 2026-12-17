@@ -1,0 +1,19 @@
+package com.ownly.backend.model.enums;
+
+public enum AssetCategory {
+    RESIDENTIAL_PROPERTY,
+    COMMERCIAL_PROPERTY,
+    LAND,
+    CARS,
+    MOTORCYCLES,
+    SCOOTERS,
+    ELECTRONICS,
+    MOBILE_PHONES,
+    LAPTOPS,
+    HOME_APPLIANCES,
+    FURNITURE,
+    GOLD_AND_JEWELLERY,
+    WATCHES,
+    COLLECTIBLES,
+    OTHER_PERSONAL_BELONGINGS
+}

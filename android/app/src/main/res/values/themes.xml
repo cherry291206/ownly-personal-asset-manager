@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.OWNLY" parent="android:Theme.Material.Light.NoActionBar" />
+
+    <style name="Theme.OWNLY.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">#111B33</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_ownly_brand</item>
+        <item name="postSplashScreenTheme">@style/Theme.OWNLY</item>
+    </style>
+</resources>
